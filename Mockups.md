@@ -7,7 +7,7 @@
 playlist.
          * [Shared hosted party](#shared-hosted-party): A code is generated for other users to access the party playlist
    * [Join a party](#join-a-party): this screen is almost identical to the [hosted party](#hosted-party) with less functionality
-*[Add songs screen](#add-a-song): Identical for hosted and joined parties, a pop up screen with search. The new song is added to the end of the playlist
+* [Add songs screen](#add-a-song): Identical for hosted and joined parties, a pop up screen with search. The new song is added to the end of the playlist
 
 ## Log in
 ![Log In](https://user-images.githubusercontent.com/42598015/78630701-8fe63600-78ee-11ea-8c75-c10b52a40c41.png)
