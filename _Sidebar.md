@@ -2,5 +2,6 @@
 * [Admin](https://github.com/Sapphire-Snail/Democrify/wiki/Admin)
    * [Meeting Minutes 24-4](https://github.com/Sapphire-Snail/Democrify/wiki/Meeting-Minutes-24-4)
    * [Meeting Minutes 5-13](https://github.com/Sapphire-Snail/Democrify/wiki/Meeting-minutes-5-13)
+   * [Meeting Minutes 5-21](https://github.com/Sapphire-Snail/Democrify/wiki/Meeting-minutes-5-21)
 * [Design](https://github.com/Sapphire-Snail/Democrify/wiki/Mockups)
 * [Contritbuting guidelines](https://github.com/Sapphire-Snail/Democrify/wiki/Workflow-and-Git-guide)
