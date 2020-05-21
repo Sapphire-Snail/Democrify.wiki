@@ -5,5 +5,5 @@
    * [Meeting Minutes 5-21](https://github.com/Sapphire-Snail/Democrify/wiki/Meeting-minutes-5-21)
 * [Design](https://github.com/Sapphire-Snail/Democrify/wiki/Design)
    * [Main app mockup](https://github.com/Sapphire-Snail/Democrify/wiki/Mockups)
-   * [Live mode mockup](https://github.com/Sapphire-Snail/Democrify/wiki/Mockups)
+   * [Live mode mockup](https://github.com/Sapphire-Snail/Democrify/wiki/Live-mode)
 * [Contritbuting guidelines](https://github.com/Sapphire-Snail/Democrify/wiki/Workflow-and-Git-guide)
