@@ -1,0 +1,2 @@
+The flowchart below describes the user's journey when using the core functionality of Democrify
+![image](https://user-images.githubusercontent.com/42598015/82746850-5b6c0200-9de8-11ea-84e6-09120f8661b8.png)
