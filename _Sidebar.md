@@ -1,7 +1,7 @@
 * [Home](https://github.com/Sapphire-Snail/Democrify/wiki)
 * [Admin](https://github.com/Sapphire-Snail/Democrify/wiki/Admin)
    * [Contritbuting guidelines](https://github.com/Sapphire-Snail/Democrify/wiki/Workflow-and-Git-guide)
-   * 
+   * [Meeting minutes](https://github.com/Sapphire-Snail/Democrify/wiki/Meeting-minutes)
 * [Design](https://github.com/Sapphire-Snail/Democrify/wiki/Design)
    * [Main app mockup](https://github.com/Sapphire-Snail/Democrify/wiki/Mockups)
    * [Live mode mockup](https://github.com/Sapphire-Snail/Democrify/wiki/Live-mode)
