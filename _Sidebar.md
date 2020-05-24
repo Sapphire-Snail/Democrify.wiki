@@ -7,3 +7,4 @@
    * [Live mode mockup](https://github.com/Sapphire-Snail/Democrify/wiki/Live-mode)
    * [User flowchart](https://github.com/Sapphire-Snail/Democrify/wiki/User-flowchart)
 * [Schemas](https://github.com/Sapphire-Snail/Democrify/wiki/Schemas)
+* [Testing](https://github.com/Sapphire-Snail/Democrify/wiki/Testing)
