@@ -7,4 +7,3 @@ This schema represents the JSON data object associated with the notion of a play
     `currentTrackChoiceURIs: [{ type: String }]` - URI of the track that has been chosen to play   
     `votes: [{ type: Schema.Types.ObjectId, ref: 'Vote' }]` - reference to the votes object that contains info about the current track vote   
     `tracksToBeAdded: []` - track that were added via the app's interface and need to be send to Spotify API
-}
