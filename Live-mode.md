@@ -2,7 +2,6 @@
 * [Live mode](#Live-mode): The screen that the user gets if accessing a collaborative playlist.
    * [Live mode (Playlist owner view)](#Live-mode-(Playlist-owner-view)): Live mode functionality for the playlist owner
 * [Voted for a track](#Voted-for-a-track): The user has voted for a track and now has to wait until the next voting.
-* 
 
 ### Live mode
 ![Live Mode](https://user-images.githubusercontent.com/42598015/82551277-034cba00-9bb4-11ea-95e2-e02d1fa8d936.png)
